@@ -13,4 +13,4 @@ Building cloud infrastructure with Terraform & Go
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/arslanbekov) · [Website](https://arslanbekov.com) · [Telegram](https://t.me/arslanbekov) · [CV](https://drive.google.com/file/d/1-Hscddnhy62YmtUamuq2xdEYo3ZSEmcR/view)
+[LinkedIn](https://linkedin.com/in/arslanbekov) · [CV](https://drive.google.com/file/d/1-Hscddnhy62YmtUamuq2xdEYo3ZSEmcR/view)

@@ -15,4 +15,4 @@ Cloud & AI infrastructure, Kubernetes, Terraform
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/arslanbekov) · [CV](https://drive.google.com/file/d/1vowei1FO_kFVx24y00PRKt1MPxaMjWXk/view) · [GitHub Sponsors](https://github.com/sponsors/arslanbekov)
+[LinkedIn](https://linkedin.com/in/arslanbekov) · [CV](https://drive.google.com/file/d/1vG7JK6ZJyPH6S9P68WC8KyXYw0g6f29-/view) · [GitHub Sponsors](https://github.com/sponsors/arslanbekov)
